@@ -70,7 +70,7 @@ pub fn partition(
                 .iter()
                 .filter_map(|r| r.get(field).and_then(|v| v.as_f64()))
                 .collect();
-            nums.sort_by(|a, b| a.partial_cmp(b).unwrap());
+            nums.sort_by(|a, b| a.partial_cmp(b).unwrap_or(std::cmp::Ordering::Equal));
             if nums.is_empty() {
                 return Ok(buckets);
             }

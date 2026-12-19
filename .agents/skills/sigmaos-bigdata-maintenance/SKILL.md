@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bigdata-maintenance
-description: Maintain SigmaOS-bigdata (sigmaos): Maintain SigmaOS-bigdata implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-bigdata (sigmaos): Maintain SigmaOS-bigdata implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-bigdata Maintenance & Parity Skill

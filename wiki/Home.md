@@ -1,6 +1,6 @@
 # SigmaOS-bigdata
 
-SigmaOS -bigdata component.
+CLI for sigmaos-bigdata.
 
 ## Overview
 

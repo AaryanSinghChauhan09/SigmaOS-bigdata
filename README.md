@@ -32,9 +32,9 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 Related SigmaOS **Data** repositories:
 
-- [SigmaOS-bi-analytics](../SigmaOS-bi-analytics/README.md) — SigmaOS BI & analytics platforms
-- [SigmaOS-data-wrangling](../SigmaOS-data-wrangling/README.md) — SigmaOS data wrangling & ETL
-- [SigmaOS-eda](../SigmaOS-eda/README.md) — SigmaOS exploratory data analysis & visualization
-- [SigmaOS-ml-dl](../SigmaOS-ml-dl/README.md) — SigmaOS machine learning & deep learning
-- [SigmaOS-notebooks](../SigmaOS-notebooks/README.md) — SigmaOS notebooks & experimentation
-- [SigmaOS-rdbms](../SigmaOS-rdbms/README.md) — SigmaOS relational database management
+- [SigmaOS-bi-analytics](https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics) — SigmaOS BI & analytics platforms
+- [SigmaOS-data-wrangling](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling) — SigmaOS data wrangling & ETL
+- [SigmaOS-eda](https://github.com/AaryanSinghChauhan09/SigmaOS-eda) — SigmaOS exploratory data analysis & visualization
+- [SigmaOS-ml-dl](https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl) — SigmaOS machine learning & deep learning
+- [SigmaOS-notebooks](https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks) — SigmaOS notebooks & experimentation
+- [SigmaOS-rdbms](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms) — SigmaOS relational database management

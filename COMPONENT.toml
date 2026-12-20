@@ -1,5 +1,6 @@
 [component]
 name = "bigdata"
+description = "CLI for sigmaos-bigdata"
 id = "sigmaos-bigdata"
 kind = "component"
 license = "GPL-3.0-or-later"

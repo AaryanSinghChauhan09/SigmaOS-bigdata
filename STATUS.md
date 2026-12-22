@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-bigdata
+- **Description:** Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `bigdata` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

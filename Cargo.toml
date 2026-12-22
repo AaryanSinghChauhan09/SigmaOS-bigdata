@@ -3,7 +3,7 @@ name = "sigmaos-bigdata"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "CLI for sigmaos-bigdata"
+description = "Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }

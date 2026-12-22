@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-bigdata
-- **Description:** CLI for sigmaos-bigdata
+- **Description:** Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store
 - **Implementation:** Rust — 2 source file(s), ~525 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: sync component contract provides and agent status (2026-12-22)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 

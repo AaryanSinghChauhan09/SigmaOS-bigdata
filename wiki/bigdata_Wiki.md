@@ -1,10 +1,10 @@
 # SigmaOS-bigdata Component Wiki
 
-CLI for sigmaos-bigdata
+Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store
 
 ## Overview
 
-SigmaOS-bigdata is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-bigdata`
 

@@ -1,10 +1,10 @@
 # SigmaOS-bigdata
 
-CLI for sigmaos-bigdata.
+Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store.
 
 ## Overview
 
-`SigmaOS-bigdata` — CLI for sigmaos-bigdata. It follows the fleet-wide
+`SigmaOS-bigdata` — Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -6,7 +6,7 @@ CLI for sigmaos-bigdata
 
 SigmaOS-bigdata is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-bigdata`
 
 **Depends on:** (none)
 

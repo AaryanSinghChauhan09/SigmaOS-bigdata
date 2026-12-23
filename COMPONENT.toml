@@ -3,6 +3,7 @@ name = "SigmaOS-bigdata"
 description = "Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store"
 id = "sigmaos-bigdata"
 kind = "component"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [component.metadata]

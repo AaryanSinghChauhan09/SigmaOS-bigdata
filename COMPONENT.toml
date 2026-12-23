@@ -1,5 +1,5 @@
 [component]
-name = "bigdata"
+name = "SigmaOS-bigdata"
 description = "Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store"
 id = "sigmaos-bigdata"
 kind = "component"

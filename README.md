@@ -37,7 +37,7 @@ Related SigmaOS **Data** repositories:
 
 - [SigmaOS-bi-analytics](https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics) — Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets
 - [SigmaOS-data-wrangling](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling) — ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records
-- [SigmaOS-eda](https://github.com/AaryanSinghChauhan09/SigmaOS-eda) — sigmaos-eda CLI — summarize a CSV file
+- [SigmaOS-eda](https://github.com/AaryanSinghChauhan09/SigmaOS-eda) — Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts
 - [SigmaOS-ml-dl](https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl) — Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics
-- [SigmaOS-notebooks](https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks) — sigmaos-notebooks — Notebooks for SigmaOS
+- [SigmaOS-notebooks](https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks) — Jupyter notebook (.ipynb) handling — parses notebook JSON into structured cells; includes a Jupyter launcher
 - [SigmaOS-rdbms](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms) — Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing
